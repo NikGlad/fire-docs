@@ -12,12 +12,35 @@
     },
     {
       "family": "ППР № 1479",
+      "relative_path": "рабочая/ППР № 1479 от 16.09.2020 (ред. 30.03.2023, с 01.03.2024).pdf",
+      "sha256": "a99add9083dfa22e5efe63ae000d726e53a6ac35dc2b8b7ffbebf74513acda31",
+      "revision": "Постановление Правительства РФ от 16.09.2020 № 1479, ред. 30.03.2023",
+      "source": "Постановления Правительства РФ от 30.03.2023 № 510 и от 03.02.2025 № 90. https://base.garant.ru/406641177/ https://base.garant.ru/411446089/",
+      "document_url": "https://02.mchs.gov.ru/uploads/resource/2024-04-15/d482ab90d73b703daedcb1d6597044f2.pdf",
+      "effective_from": "2024-03-01",
+      "effective_until": "2025-09-01",
+      "scope_note": "Полный текст с приложениями. Копия КонсультантПлюс с сайта МЧС. Для требований эксплуатации дополнительно проверить дату события и сроки действия ППР."
+    },
+    {
+      "family": "ППР № 1479",
       "relative_path": "рабочая/Постановление от 16_09_2020 № 1479 Об утверждении ППР РФ.pdf",
       "sha256": "9368a0c29e7bc9d81ac386bd0963ba6c974970a96b66b9151f3d5ed94259d8db",
       "revision": "Изменения от 03.02.2025",
-      "source": "https://www.kontur-extern.ru/info/normativ/document/1/509843-postanovlenie-pravitelstva-rf-ot-05-12-2026-n-1680",
+      "source": "Постановление Правительства РФ от 03.02.2025 № 90, действие с 01.09.2025. https://base.garant.ru/411446089/ Смена редакции с 15.12.2026. https://www.kontur-extern.ru/info/normativ/document/1/509843-postanovlenie-pravitelstva-rf-ot-05-12-2026-n-1680",
       "effective_from": "2025-09-01",
-      "effective_until": "2026-12-15"
+      "effective_until": "2026-12-15",
+      "scope_note": "Для требований эксплуатации дополнительно проверить дату события и сроки действия ППР."
+    },
+    {
+      "family": "ППР № 1479",
+      "relative_path": "рабочая/ППР № 1479 от 16.09.2020 (ред. 05.12.2026, с 15.12.2026).pdf",
+      "sha256": "f7ce83289daaa356eedeb31c3b18215a1040b2a0b8f4388e5d293f985782884f",
+      "revision": "Постановление Правительства РФ от 16.09.2020 № 1479, ред. 05.12.2026",
+      "source": "Постановление Правительства РФ от 05.12.2026 № 1680, п. 1. Действие продлено по 01.09.2028 включительно. https://www.consultant.ru/document/cons_doc_LAW_550919/ https://www.kontur-extern.ru/info/normativ/document/1/509843-postanovlenie-pravitelstva-rf-ot-05-12-2026-n-1680",
+      "document_url": "https://www.kontur-extern.ru/info/normativ/document/1/509878-postanovlenie-pravitelstva-rf-ot-16-09-2020-n-1479",
+      "effective_from": "2026-12-15",
+      "effective_until": "2028-09-02",
+      "scope_note": "В п. 2 постановления изменён срок действия. Текст самих Правил и приложений сохранён. Рабочий PDF из сводной редакции Контур.Экстерн. Для требований эксплуатации дополнительно проверить дату события и сроки действия ППР."
     },
     {
       "family": "Пособие по СП 12",
@@ -797,6 +820,16 @@
     },
     {
       "family": "СП 1.13130",
+      "relative_path": "рабочая/СП 1.13130.2020 (с 01.11.2024).pdf",
+      "sha256": "ec71ca16eb2192937f4607fdc056567dc293302039728c7366ba3155c8821312",
+      "revision": "СП 1.13130.2020. С изменениями № 1, 2",
+      "source": "Приказ МЧС России от 19.03.2020 № 194. Изменения № 1 и 2 утверждены приказами от 21.11.2023 № 1203 и от 21.08.2024 № 681. Изменение № 3 утверждено приказом от 16.06.2025 № 502. П. 111.5 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/changesdetails/ee7694ef-bc2a-4c21-8e1f-abf43e08187a https://protect.gost.ru/sp/changesdetails/de574ad5-67fc-4e31-a0a5-a793c94b1cc7",
+      "document_url": "https://omicronpro.ru/netcat_files/multifile/2467/24/SP_1.13130_Sistemy_protivopozharnoy.pdf",
+      "effective_from": "2024-11-01",
+      "effective_until": "2025-07-03"
+    },
+    {
+      "family": "СП 1.13130",
       "relative_path": "рабочая/СП 1.13130.2020 Нормы для проверки оценки АР от 10.03.26 (с 01.07.25) для печати.pdf",
       "sha256": "600a75b1457d5bc482abe35a786798e4dc30d8ca0fb001a70d139e64f83d48ec",
       "revision": "СП 1.13130.2020 · изм. 1–3",
@@ -836,8 +869,51 @@
       "relative_path": "рабочая/СП 113.13330.2023 Стоянки автомобилей от 25.10.24 для печати.pdf",
       "sha256": "ea60021c992304000f2ed7a9842025440840382020ae98723785081bd1e47212",
       "revision": "Рабочий экземпляр",
-      "source": "Уточнить состав изменений. Позиция 131.2 перечня ограничена 01.06.2026.",
+      "source": "Титул от 21.01.2024, в пп. 6.2.15 и 7.10.9 нет изменения № 1. Оставлена аннотированная справочная копия. С 16.10.2024 используются проверенные сводные редакции.",
       "reference_only": true
+    },
+    {
+      "family": "СП 113.13330",
+      "relative_path": "рабочая/СП 113.13330.2023 (с 16.10.2024).pdf",
+      "sha256": "4c71fffdd73561788978d4f5f5ac52efcf71c9c0108fa532d4cf4d52303fde0b",
+      "revision": "СП 113.13330.2023. Изм. № 1",
+      "source": "Приказ Минстроя России от 19.09.2024 № 630/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/cd44ca83-ba0f-43e3-a8d6-ac337c961090 Следующее изменение https://protect.gost.ru/sp/changesdetails/0e7eda89-c653-47ba-8355-82867368aeeb",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_01052025/prikaz/0/sp_113_13330_2023_snip_21-02-99_stoyanki_avtomobiley_utv_i.html",
+      "effective_from": "2024-10-16",
+      "effective_until": "2025-02-25",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. С 01.06.2026 СП 113 заменён в перечне приказа № 2594 на СП 551.1311500.2026 (п. 131.3). Автоматически применять СП 113 как подтверждение соблюдения 123-ФЗ с этой даты недопустимо. Срок применения по перечню № 2594 отличается от дат введения изменений в действие. Проверить даты и состав позиций 131.1 и 131.2 отдельно. Даты в перечне и в карточках изменений не совпадают."
+    },
+    {
+      "family": "СП 113.13330",
+      "relative_path": "рабочая/СП 113.13330.2023 (с 25.02.2025).pdf",
+      "sha256": "566e6f26aabc01853a0a0cea937322d26d4dba9d54e24c56519212a0dc242ab1",
+      "revision": "СП 113.13330.2023. Изм. № 1–2",
+      "source": "Приказ Минстроя России от 27.12.2024 № 938/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/0e7eda89-c653-47ba-8355-82867368aeeb Следующее изменение https://protect.gost.ru/sp/changesdetails/d9f1b091-6a91-4c03-923f-d4fe0639ef71",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_01032025/prikaz/0/sp_113_13330_2023_snip_21-02-99_stoyanki_avtomobiley_utv_i.html",
+      "effective_from": "2025-02-25",
+      "effective_until": "2026-01-16",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. С 01.06.2026 СП 113 заменён в перечне приказа № 2594 на СП 551.1311500.2026 (п. 131.3). Автоматически применять СП 113 как подтверждение соблюдения 123-ФЗ с этой даты недопустимо. Срок применения по перечню № 2594 отличается от дат введения изменений в действие. Проверить даты и состав позиций 131.1 и 131.2 отдельно. Даты в перечне и в карточках изменений не совпадают."
+    },
+    {
+      "family": "СП 113.13330",
+      "relative_path": "рабочая/СП 113.13330.2023 (с 16.01.2026).pdf",
+      "sha256": "75c5256d6ad1c14f479956e776034a5ff14f9f3670fc0dc023a0f7fdb2f91921",
+      "revision": "СП 113.13330.2023. Изм. № 1–3",
+      "source": "Приказ Минстроя России от 16.12.2025 № 803/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/d9f1b091-6a91-4c03-923f-d4fe0639ef71 Следующее изменение https://protect.gost.ru/sp/changesdetails/46e37b78-e142-4141-b753-095734febeb9",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_01032026/prikaz/0/sp_113_13330_2023_snip_21-02-99_stoyanki_avtomobiley_utv_i.html",
+      "effective_from": "2026-01-16",
+      "effective_until": "2026-10-03",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. С 01.06.2026 СП 113 заменён в перечне приказа № 2594 на СП 551.1311500.2026 (п. 131.3). Автоматически применять СП 113 как подтверждение соблюдения 123-ФЗ с этой даты недопустимо. В перечне № 2594 эта редакция не указана. Проверить даты и состав позиций 131.1 и 131.2 отдельно. Даты в перечне и в карточках изменений не совпадают."
+    },
+    {
+      "family": "СП 113.13330",
+      "relative_path": "рабочая/СП 113.13330.2023 (с 03.10.2026).pdf",
+      "sha256": "413a04b491065804cd9f6631b2a2b1021298fc8ef5d1238639593bfb780aafbe",
+      "revision": "СП 113.13330.2023. Изм. № 1–4",
+      "source": "Приказ Минстроя России от 02.09.2026 № 584/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/46e37b78-e142-4141-b753-095734febeb9",
+      "document_url": "https://rulaws.ru/acts/Prikaz-Minstroya-Rossii-ot-05.10.2023-N-718_pr/",
+      "effective_from": "2026-10-03",
+      "scope_note": "Поисковый PDF из сводной редакции RuLaws.ru. Обе иллюстрации рисунка Б.1 перенесены из предыдущей редакции Меганорм. Изменение № 4 не меняло приложение Б. С 01.06.2026 СП 113 заменён в перечне приказа № 2594 на СП 551.1311500.2026 (п. 131.3). Автоматически применять СП 113 как подтверждение соблюдения 123-ФЗ с этой даты недопустимо. В перечне № 2594 эта редакция не указана. Дата введения по карточке Росстандарта 03.10.2026, официальное опубликование 05.10.2026. На пограничные даты нужна сверка."
     },
     {
       "family": "СП 12.13130",
@@ -846,6 +922,28 @@
       "revision": "СП 12.13130.2009 · изм. 1",
       "source": "Позиция 121.1 перечня № 2594, ред. 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
       "effective_from": "2011-02-01"
+    },
+    {
+      "family": "СП 120.13330",
+      "relative_path": "рабочая/СП 120.13330.2022 (с 20.10.2024).pdf",
+      "sha256": "086b95066a08cab74465e8fd0e1acec8890c8439ad5b44cc40343bbee2bececd",
+      "revision": "СП 120.13330.2022. Изм. № 1",
+      "source": "Приказ Минстроя России от 20.09.2024 № 636/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/e5e7943f-7f6a-4460-bbfe-4a623caaceb8 Следующее изменение https://protect.gost.ru/sp/changesdetails/c5bc4c7d-5ece-42e8-9a6b-aaadbc649284",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_04112024/metodika/0/sp_120_13330_2022_svod_pravil_metropoliteny_snip_32-02-2003.html",
+      "effective_from": "2024-10-20",
+      "effective_until": "2025-02-24",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. В перечне № 2594 эта редакция не указана."
+    },
+    {
+      "family": "СП 120.13330",
+      "relative_path": "рабочая/СП 120.13330.2022 (с 24.02.2025).pdf",
+      "sha256": "fe12b194748eddc3e7332f2ef73804699600188d8f52cf30585a6ce78fc1e832",
+      "revision": "СП 120.13330.2022. Изм. № 1–2",
+      "source": "Приказ Минстроя России от 17.01.2025 № 17/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/c5bc4c7d-5ece-42e8-9a6b-aaadbc649284 Следующее изменение https://protect.gost.ru/sp/changesdetails/2c3a4342-dc64-4b21-bb46-cb96f9f54c34",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_26042025/metodika/0/sp_120_13330_2022_svod_pravil_metropoliteny_snip_32-02-2003.html",
+      "effective_from": "2025-02-24",
+      "effective_until": "2026-02-19",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. По п. 132 перечня № 2594 отдельные пункты с 28.11.2025 до внесения изменения в свод правил."
     },
     {
       "family": "СП 120.13330",
@@ -877,6 +975,17 @@
     },
     {
       "family": "СП 153.13130",
+      "relative_path": "рабочая/СП 153.13130.2013 (с 01.09.2016).pdf",
+      "sha256": "39ba1192a80a71af003fd8fb7f45e29be2c11bd9c6aedbfce6cf2fd8f4337866",
+      "revision": "СП 153.13130.2013. С изменением № 1",
+      "source": "Приказ МЧС России от 25.12.2012 № 804. Изменение № 1 утверждено приказом от 18.07.2016 № 384, изменение № 2 — от 22.05.2026 № 369. П. 134.1 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/changesdetails/9854efb2-3814-41b9-85de-ef1f43f45a67 https://protect.gost.ru/sp/changesdetails/af1605cf-3a48-419e-86af-156b391d0ec2",
+      "document_url": "https://meganorm.ru/mega_doc/dop_fire/apellyatsionnoe_opredelenie_murmanskogo_oblastnogo_suda_ot_984/0/prikaz_mchs_rossii_ot_25_12_2012_N_804_ob_utverzhdenii_svoda.html",
+      "effective_from": "2016-09-01",
+      "effective_until": "2026-07-10",
+      "scope_note": "PDF сформирован из сводной редакции МегаНорм."
+    },
+    {
+      "family": "СП 153.13130",
       "relative_path": "рабочая/СП 153.13130.2013 (с 10.07.2026).pdf",
       "sha256": "4822a6d63d68e716fbaf8aadca37f0db2ec115472eb588adad280a708f1c0ba4",
       "revision": "С изменениями № 1, 2",
@@ -895,6 +1004,17 @@
     },
     {
       "family": "СП 156.13130",
+      "relative_path": "рабочая/СП 156.13130.2014 (с 01.07.2024).pdf",
+      "sha256": "4c43834ad7a58adf64bbcafeb4c23fe58a05f5b4f0e53c68ee842a3fdeb9fbc1",
+      "revision": "СП 156.13130.2014. Изменения № 1 и 2",
+      "source": "Приказ МЧС России от 05.05.2014 № 221. Изменения от 18.08.2023 № 842 и от 21.06.2024 № 505. https://protect.gost.ru/sp/changesdetails/132c0076-4249-455f-850c-650d637454fa Изменение № 3 утверждено приказом МЧС России от 29.12.2025 № 1267 и вводится с даты опубликования. https://www.consultant.ru/document/cons_doc_LAW_529918/ Дата введения и официального опубликования по Росстандарту — 12.03.2026. https://protect.gost.ru/sp/changesdetails/58f4d9ea-d573-40a4-9e3c-e6c2e43a72c5 Позиции 136.2 и 136.3 перечня по приказу Росстандарта от 28.11.2025 № 2594 в редакции от 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
+      "document_url": "https://meganorm.ru/mega_doc/norm_update_01032025/prikaz/0/sp_156_13130_2014_svod_pravil_stantsii_avtomobilnye.html",
+      "effective_from": "2024-07-01",
+      "effective_until": "2026-03-12",
+      "scope_note": "Позиции 136.2 и 136.3 перечня № 2594 указывают 15.02.2026. На период с 15.02.2026 по 11.03.2026 включительно требуется ручная проверка расхождения с датой официального опубликования 12.03.2026. PDF подготовлен по полному тексту редакции от 21.06.2024. Пагинация отличается от печатного издания."
+    },
+    {
+      "family": "СП 156.13130",
       "relative_path": "рабочая/СП 156.13130.2014 от 08.04.26 (с 15.02.26) для печати.pdf",
       "sha256": "53968161e2291ec77e6cc1a224b01b2113a3ca04c3b24f55690d3edf26575f94",
       "revision": "СП 156.13130.2014 · изм. 1–3",
@@ -909,6 +1029,17 @@
       "source": "Приказ МЧС России от 08.12.2014 № 684. https://protect.gost.ru/sp/details/11f17b0b-3981-49ee-ac24-680247dd8c1f",
       "document_url": "https://files.stroyinf.ru/Data2/1/4293766/4293766850.pdf",
       "effective_from": "2014-12-15"
+    },
+    {
+      "family": "СП 2.13130",
+      "relative_path": "рабочая/СП 2.13130.2020 (с 20.12.2023).pdf",
+      "sha256": "803c76db713b3179211823a099927e94fb53c2d4dfce14916714e00c5296aef0",
+      "revision": "СП 2.13130.2020. С изменением № 1",
+      "source": "Приказ МЧС России от 12.03.2020 № 151. Изменение № 1 утверждено приказом от 20.06.2023 № 641, изменение № 2 — от 06.11.2025 № 999. П. 112.4 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/changesdetails/e3448856-9058-4c5b-9c42-d9c36aa83ed6 https://protect.gost.ru/sp/changesdetails/fd8720c4-ae0b-496f-8796-eec45a151fbf",
+      "document_url": "https://meganorm.ru/mega_doc/fire/pravila/0/prikaz_mchs_rossii_ot_12_03_2020_N_151_red_ot_20_06_2023_ob.html",
+      "effective_from": "2023-12-20",
+      "effective_until": "2026-01-01",
+      "scope_note": "PDF сформирован из сводной редакции МегаНорм."
     },
     {
       "family": "СП 2.13130",
@@ -1009,6 +1140,17 @@
     },
     {
       "family": "СП 326.1311500",
+      "relative_path": "рабочая/СП 326.1311500.2017 (с 01.03.2024).pdf",
+      "sha256": "bc2305694d2dc4dfeb050cd46e60674be5c7c1b39020e184cfd391becaafdffc",
+      "revision": "СП 326.1311500.2017. Изменение № 1",
+      "source": "Приказ МЧС России от 27.12.2017 № 597. Изменение № 1 от 21.08.2023. https://protect.gost.ru/sp/changesdetails/28f39cff-b4b5-4bbc-b9a3-7adc47fe421b Изменение № 2 утверждено приказом МЧС России от 30.12.2025 № 1270. https://protect.gost.ru/sp/changesdetails/6958b0ba-b8e6-4a13-94cf-59e26ec1e92e Позиции 143.1 и 143.2 перечня по приказу Росстандарта от 28.11.2025 № 2594 в редакции от 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
+      "document_url": "https://meganorm.ru/mega_doc/norm/pravila/0/sp_326_1311500_2017_svod_pravil_obekty_malotonnazhnogo.html",
+      "effective_from": "2024-03-01",
+      "effective_until": "2026-02-19",
+      "scope_note": "Номер приказа МЧС России от 21.08.2023 в редакции документа — 843, в карточке изменения № 1 Росстандарта — 873. Даты действия совпадают. PDF подготовлен по полному тексту редакции от 21.08.2023. Пагинация отличается от печатного издания."
+    },
+    {
+      "family": "СП 326.1311500",
       "relative_path": "рабочая/СП 326.1311500.2017 (с 19.02.2026).pdf",
       "sha256": "f684ca7212c1c76651b80342f67031dad7a7b3499883ac987e36ac75f5033a92",
       "revision": "С изменениями № 1, 2",
@@ -1097,11 +1239,33 @@
     },
     {
       "family": "СП 484.1311500",
+      "relative_path": "рабочая/СП 484.1311500.2020 (с 01.03.2021).pdf",
+      "sha256": "269424a120bac656ca30e50ac18ff432f3b9855fd228130aafc9a4c653a682c6",
+      "revision": "СП 484.1311500.2020. Первоначальная редакция",
+      "source": "Приказ МЧС России от 31.07.2020 № 582. https://protect.gost.ru/sp/details/e891a0d8-5003-42a3-8b86-682f26c69f6d Изменение № 1 утверждено приказом МЧС России от 27.03.2025 № 252. https://protect.gost.ru/sp/changesdetails/85ff7ee2-fa84-47bf-905d-b3bb517b65dd Позиции 123 и 123.1 перечня по приказу Росстандарта от 28.11.2025 № 2594 в редакции от 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
+      "document_url": "https://lafet01.ru/files/docs/sp_484.1311500.2020.pdf",
+      "effective_from": "2021-03-01",
+      "effective_until": "2025-09-01",
+      "scope_note": "Дата приказа № 582 в предисловии официального издания — 31.07.2020, в карточке Росстандарта — 21.07.2020. Обе даты относятся к утверждению, дата введения единая."
+    },
+    {
+      "family": "СП 484.1311500",
       "relative_path": "рабочая/СП484.1311500.2020 от 26.06.25 (с 01.09.25) для печати.pdf",
       "sha256": "7bd2f87f40f0caca492094ca67942a716850b47cc0abbc6a088982e6639938e7",
       "revision": "СП 484.1311500.2020 · изм. 1",
       "source": "Позиция 123.1 перечня № 2594, ред. 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
       "effective_from": "2025-09-01"
+    },
+    {
+      "family": "СП 485.1311500",
+      "relative_path": "рабочая/СП 485.1311500.2020 (с 01.03.2021).pdf",
+      "sha256": "4b5e440e8448eff3d7357a6eb097777d83b5a9c55dc231cc6832b218b946a3ee",
+      "revision": "СП 485.1311500.2020. Первоначальная редакция",
+      "source": "Приказ МЧС России от 31.08.2020 № 628. https://protect.gost.ru/sp/details/ec6c8087-0ec1-4460-a4a3-971261233a28 Изменение № 1 утверждено приказом МЧС России от 15.12.2025 № 1196. https://protect.gost.ru/sp/changesdetails/e4904f4f-c14a-416b-9ab6-8184a1859ae5 Позиции 124 и 124.1 перечня по приказу Росстандарта от 28.11.2025 № 2594 в редакции от 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
+      "document_url": "https://txcom.ru/f/sp-485-1311500-2020.pdf",
+      "effective_from": "2021-03-01",
+      "effective_until": "2026-01-01",
+      "scope_note": "Позиция 124 содержит «по 01.01.2026». С 01.01.2026 действует изменение № 1 согласно карточке изменения и позиции 124.1."
     },
     {
       "family": "СП 485.1311500",
@@ -1124,11 +1288,34 @@
     },
     {
       "family": "СП 486.1311500",
+      "relative_path": "рабочая/СП 486.1311500.2020 (с 01.03.2021).pdf",
+      "sha256": "7ad632334193871e57d8899df0594d3bd3c44dd498ea062e96929aca156f201d",
+      "revision": "СП 486.1311500.2020. Первоначальная редакция",
+      "source": "Приказ МЧС России от 20.07.2020 № 539. https://protect.gost.ru/sp/details/8a25e2be-7397-4c9d-ba0c-5d152a9b2973 Изменение № 1 утверждено приказом МЧС России от 16.05.2025 № 417. https://protect.gost.ru/sp/changesdetails/57a66e5e-af70-413f-866f-ec0448fa23d4 Позиции 125 и 125.1 перечня по приказу Росстандарта от 28.11.2025 № 2594 в редакции от 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
+      "document_url": "https://mchs.gov.ru/uploads/document/2023-05-03/2533ff8ea5758d47b97779de884976df.docx",
+      "effective_from": "2021-03-01",
+      "effective_until": "2025-06-16",
+      "scope_note": "PDF получен из файла DOCX МЧС России, опубликованного до изменения № 1."
+    },
+    {
+      "family": "СП 486.1311500",
       "relative_path": "рабочая/СП 486.1311500.2020 от 04.03.26 (с 16.06.25) для печати.pdf",
       "sha256": "80ece82e5128a71ca817137cb80eb7d338cb5e925cb09873472b737e3dda2e7a",
       "revision": "СП 486.1311500.2020 · изм. 1",
-      "source": "Позиция 125.1 перечня № 2594, ред. 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594",
-      "effective_from": "2025-06-16"
+      "source": "Позиция 125.1 перечня № 2594, ред. 27.08.2026. https://www.kontur-extern.ru/info/normativ/document/1/509220-prikaz-rosstandarta-ot-28-11-2025-n-2594 Поправка с 23.06.2026. https://protect.gost.ru/sp/changesdetails/80264e44-84d3-4da5-9629-ca91ab7105a5",
+      "effective_from": "2025-06-16",
+      "effective_until": "2026-06-23",
+      "scope_note": "Редакция без поправки к графе СПС строки 44 таблицы 3."
+    },
+    {
+      "family": "СП 486.1311500",
+      "relative_path": "рабочая/СП 486.1311500.2020 с поправкой (с 23.06.2026).pdf",
+      "sha256": "24cfdae3c0977c5e1d4cc2e0727b0dcc10f3774bc59606dc66d7e9bf1208663f",
+      "revision": "СП 486.1311500.2020. Изменение № 1 и поправка от 23.06.2026",
+      "source": "Изменение № 1 утверждено приказом МЧС России от 16.05.2025 № 417. https://protect.gost.ru/sp/changesdetails/57a66e5e-af70-413f-866f-ec0448fa23d4 Поправка утверждена МЧС России 05.06.2026. Дата введения и официального опубликования — 23.06.2026. https://protect.gost.ru/sp/changesdetails/80264e44-84d3-4da5-9629-ca91ab7105a5",
+      "document_url": "https://www.consultant.ru/document/cons_doc_LAW_540765/",
+      "effective_from": "2026-06-23",
+      "scope_note": "В копии файла «СП 486.1311500.2020 от 04.03.26 (с 16.06.25) для печати.pdf» на странице 20 в графу «СПС» пункта 44 таблицы 3 внесено «Независимо от площади». Другие пункты и страницы исходной редакции сохранены. Поправка имеет самостоятельную карточку Росстандарта."
     },
     {
       "family": "СП 5.13130",
@@ -1261,13 +1448,35 @@
     },
     {
       "family": "СП 6.13130",
+      "relative_path": "рабочая/СП 6.13130.2021 (с 06.10.2021).pdf",
+      "sha256": "eb7dd8bb4e3a13bd3e17b41477a25fe8587054e8bbc85897167d077eb680761c",
+      "revision": "СП 6.13130.2021. Первоначальная редакция",
+      "source": "Приказ МЧС России от 06.04.2021 № 200. С 29.06.2026 заменён СП 6.13130.2025 по приказу от 29.12.2025 № 1263. П. 116.2 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/details/94498c19-6f5c-4d05-b02c-4414517a09e8 https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f",
+      "document_url": "https://spkab.ru/assets/GOST/%D0%A1%D0%B2%D0%BE%D0%B4%D1%8B%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB/sp-6.13130.2021.pdf",
+      "effective_from": "2021-10-06",
+      "effective_until": "2026-06-29",
+      "scope_note": "Официальное издание Стандартинформа 2021 года."
+    },
+    {
+      "family": "СП 6.13130",
+      "relative_path": "рабочая/СП 6.13130.2025 с первой поправкой (с 29.06.2026).pdf",
+      "sha256": "962bf359d5d78d589af8bd76c4f26ffba37223088b919eee4eb4cb33279921a2",
+      "revision": "СП 6.13130.2025. С поправкой от 05.06.2026",
+      "source": "Приказ МЧС России от 29.12.2025 № 1263. Поправка от 05.06.2026 введена с 25.06.2026, до вступления в силу самого СП. Вторая поправка от 04.09.2026 введена с 21.09.2026. https://www.consultant.ru/document/cons_doc_LAW_539113/ https://www.consultant.ru/document/cons_doc_LAW_550958/ П. 116.3 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f https://protect.gost.ru/sp/changesdetails/a70a24ad-74e3-42d3-aa01-93bb942fad14 https://protect.gost.ru/sp/changesdetails/4b6ce615-da15-40de-9169-95d64738292c",
+      "document_url": "https://meganorm.ru/mega_doc/dop_fire_update_01042026/0/prikaz_mchs_rossii_ot_27_12_2017_N_597_red_ot_30_12_2025_ob/0/prikaz_mchs_rossii_ot_29_12_2025_N_1263_ob_utverzhdenii.html",
+      "effective_from": "2026-06-29",
+      "effective_until": "2026-09-21",
+      "scope_note": "Справочная редакция сформирована из полного текста МегаНорм с внесением первой поправки в абз. 1 п. 6.4 по её опубликованному тексту. Вторая поправка пока не действовала. По п. 116.3 перечня № 2594 исключены абз. 2 п. 5.4, примечание 3 к табл. 6.1 и приложение Е."
+    },
+    {
+      "family": "СП 6.13130",
       "relative_path": "рабочая/СП 6.13130.2025 (с 29.06.2026).pdf",
       "sha256": "e02663353c6601ad98730b5d4956011602dec0b8caa82cfdc9668baac88b7cc7",
-      "revision": "С поправкой от 05.06.2026",
-      "source": "Приказ МЧС России от 29.12.2025 № 1263. https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f Поправка утверждена 05.06.2026, введена с 25.06.2026. https://protect.gost.ru/sp/changesdetails/a70a24ad-74e3-42d3-aa01-93bb942fad14",
+      "revision": "СП 6.13130.2025 с двумя поправками от 05.06.2026 и 04.09.2026",
+      "source": "Приказ МЧС России от 29.12.2025 № 1263. https://protect.gost.ru/sp/details/40528e45-0061-4e4f-816d-8789a254389f Поправка утверждена 05.06.2026, введена с 25.06.2026. https://protect.gost.ru/sp/changesdetails/a70a24ad-74e3-42d3-aa01-93bb942fad14 Вторая поправка с 21.09.2026. https://protect.gost.ru/sp/changesdetails/4b6ce615-da15-40de-9169-95d64738292c https://www.consultant.ru/document/cons_doc_LAW_550958/",
       "document_url": "https://portal.bolid.ru/files/551/729/SP6_13130.pdf",
-      "effective_from": "2026-06-29",
-      "scope_note": "Поправка к абзацу первому п. 6.4 учтена. СП действует с 29.06.2026."
+      "effective_from": "2026-09-21",
+      "scope_note": "В имени указана дата введения СП 29.06.2026. По содержанию примечания к п. 5.17 и пояснения к формуле Б.4 данный экземпляр содержит также поправку с 21.09.2026. Для более ранних дат выбрана отдельная копия."
     },
     {
       "family": "СП 60.13330",
@@ -1280,6 +1489,28 @@
     },
     {
       "family": "СП 60.13330",
+      "relative_path": "рабочая/СП 60.13330.2020 (с 20.10.2024).pdf",
+      "sha256": "3990212c598e09856415813eeea8b82c85f24fe4056b244087f0a9cd655ada29",
+      "revision": "СП 60.13330.2020. Поправка, изм. № 1–4",
+      "source": "Приказ Минстроя России от 30.09.2024 № 663/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/63165a1a-8a79-4867-81a7-fd21670d80f0 Следующее изменение https://protect.gost.ru/sp/changesdetails/ab018bcf-ba2a-41ec-9f47-36393b66d6c2",
+      "document_url": "https://meganorm.ru/mega_doc/dop_fire_update_26042025/reshenie_orlovskogo_ufas_rossii_ot_26_03_2025_N_057_06/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+      "effective_from": "2024-10-20",
+      "effective_until": "2025-02-25",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм. Срок применения по перечню № 2594 отличается от дат введения изменений в действие. В позиции 122.5 указан период с 30.09.2024, карточка изменения № 4 даёт 20.10.2024."
+    },
+    {
+      "family": "СП 60.13330",
+      "relative_path": "рабочая/СП 60.13330.2020 (с 25.02.2025).pdf",
+      "sha256": "2882cd21f87f063f2022ce200760906746e5a797a1786ad2b3f9d4b3b38abca0",
+      "revision": "СП 60.13330.2020. Поправка, изм. № 1–5",
+      "source": "Приказ Минстроя России от 17.01.2025 № 17/пр. Росстандарт https://protect.gost.ru/sp/changesdetails/ab018bcf-ba2a-41ec-9f47-36393b66d6c2 Следующее изменение https://protect.gost.ru/sp/changesdetails/25d65837-dfb6-408b-948f-e7f254851ded",
+      "document_url": "https://meganorm.ru/mega_doc/dop_fire/opredelenie_verkhovnogo_suda_rf_ot_20_11_2023_N/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
+      "effective_from": "2025-02-25",
+      "effective_until": "2026-07-07",
+      "scope_note": "Поисковый PDF из сводного текста Меганорм."
+    },
+    {
+      "family": "СП 60.13330",
       "relative_path": "рабочая/СП 60.13330.2020 (с 07.07.2026).pdf",
       "sha256": "9a48e46fe8a60e4e9990a35ae9b5268ce1b0c10ec9575c11e6a4f6ca5d618935",
       "revision": "Поправка, изм. № 1–6",
@@ -1287,6 +1518,17 @@
       "document_url": "https://meganorm.ru/mega_doc/norm_update_01082026/metodika/0/sp_60_13330_2020_svod_pravil_otoplenie_ventilyatsiya_i.html",
       "effective_from": "2026-07-07",
       "scope_note": "Поисковый PDF из сводной редакции Меганорм от 26.05.2026. Сохранены 102 изображения. В п. Ж.5 учтена поправка ИУС № 6 за 2021 г. к ссылке на формулу (Ж.14)."
+    },
+    {
+      "family": "СП 7.13130",
+      "relative_path": "рабочая/СП 7.13130.2013 (с 12.09.2020).pdf",
+      "sha256": "7a68f1384c5f121655f44eeb73478440dda92747a01f0ffe06c20986f619b19b",
+      "revision": "СП 7.13130.2013. С изменениями № 1, 2",
+      "source": "Приказ МЧС России от 21.02.2013 № 116. Изменения утверждены приказами от 27.02.2020 № 119 и от 12.03.2020 № 152. Изменение № 3 утверждено приказом от 27.03.2025 № 251. П. 117.3 перечня по приказу Росстандарта от 28.11.2025 № 2594. https://protect.gost.ru/sp/changesdetails/8a0a3bad-e96f-47b7-a61d-0870861cdb77 https://protect.gost.ru/sp/changesdetails/1674409e-999a-4b6a-9e31-b0b0e32bbac2 https://protect.gost.ru/sp/changesdetails/0072e4d1-29d1-4339-af53-48ba9e3103f8",
+      "document_url": "https://ulsu.ru/media/uploads/khvoynitsky%40gmail.com/2022/11/07/%D0%A1%D0%9F%207%2013130-2013.pdf",
+      "effective_from": "2020-09-12",
+      "effective_until": "2025-07-01",
+      "scope_note": "Изменения 2020 года включены. В карточках Росстандарта номера изменений № 1 и 2 указаны в ином порядке, чем в тексте приказов. Общий период применения совпадает."
     },
     {
       "family": "СП 7.13130",
@@ -1321,6 +1563,27 @@
       "source": "https://base.garant.ru/12161584/",
       "effective_from": "2024-01-05",
       "effective_until": "2026-03-01"
+    },
+    {
+      "family": "ФЗ 123",
+      "relative_path": "рабочая/ФЗ № 123-ФЗ от 22.07.2008 (ред. 31.07.2025, с 01.03.2026).pdf",
+      "sha256": "e7e6e8cc7c711618cd28c9ccc428f0e38caafb1ad0746f3f09b5b8ff15b80337",
+      "revision": "123-ФЗ, ред. от 31.07.2025",
+      "source": "Федеральный закон от 31.07.2025 № 304-ФЗ. https://base.garant.ru/12161584/",
+      "document_url": "https://slkcenter.ru/wp-content/uploads/2026/09/22.07.2008_N_123_____________________.pdf",
+      "effective_from": "2026-03-01",
+      "effective_until": "2026-08-04",
+      "scope_note": "Изменена ч. 7 ст. 64. Полный текст КонсультантПлюс с приложением."
+    },
+    {
+      "family": "ФЗ 123",
+      "relative_path": "рабочая/ФЗ № 123-ФЗ от 22.07.2008 (ред. 04.08.2026, с 04.08.2026).pdf",
+      "sha256": "991f5fc6a07e058699518cd1c209d0c7811ffe89bc1ce238166706b26bb75fbc",
+      "revision": "123-ФЗ, ред. от 04.08.2026",
+      "source": "Федеральный закон от 04.08.2026 № 330-ФЗ, ст. 9. https://base.garant.ru/414700781/493aff9450b0b89b29b367693300b74a/ https://base.garant.ru/12161584/",
+      "document_url": "https://www.kontur-extern.ru/info/normativ/document/1/507610-federalnyy-zakon-ot-22-07-2008-n-123-fz",
+      "effective_from": "2026-08-04",
+      "scope_note": "С учётом изменений ч. 7 ст. 64 с 01.03.2026, ч. 7 ст. 6 и ч. 2 ст. 144 с 04.08.2026. Рабочий PDF из сводной редакции Контур.Экстерн."
     }
   ]
 }
